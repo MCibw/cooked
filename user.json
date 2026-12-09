@@ -1,1 +1,4 @@
-newusername
+{
+  "username": "playerusername",
+  "enabled": true
+}
